@@ -1,0 +1,3 @@
+discord.py
+yfinance
+pandas-market-calendars
